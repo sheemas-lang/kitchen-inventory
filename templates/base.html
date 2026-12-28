@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="{{ get_locale().language }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1c2822">
+  <title>{% block title %}{{ _("Kitchen inventory") }}{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <a href="{{ url_for('dashboard') }}">
+        <span class="mark">KI</span>
+        <span>
+          <strong>{{ _("Kitchen inventory") }}</strong>
+          <small>{{ _("Institutional kitchen stock") }}</small>
+        </span>
+      </a>
+    </div>
+
+    <nav class="noprint">
+      <a class="{% if request.endpoint == 'dashboard' %}active{% endif %}"
+         href="{{ url_for('dashboard') }}">{{ _("Dashboard") }}</a>
+      <a class="{% if request.endpoint in ['inventory', 'item_detail', 'batch_edit'] %}active{% endif %}"
+         href="{{ url_for('inventory') }}">{{ _("Inventory") }}</a>
+      <a class="{% if request.endpoint == 'new_item' %}active{% endif %}"
+         href="{{ url_for('new_item') }}">{{ _("Add ingredient") }}</a>
+      <a class="{% if request.endpoint == 'consume' %}active{% endif %}"
+         href="{{ url_for('consume') }}">{{ _("Record use") }}</a>
+      <a class="{% if request.endpoint == 'expiry' %}active{% endif %}"
+         href="{{ url_for('expiry') }}">{{ _("Use first") }}</a>
+      <a class="{% if request.endpoint == 'low_stock' %}active{% endif %}"
+         href="{{ url_for('low_stock') }}">{{ _("Running low") }}</a>
+      <a class="{% if request.endpoint == 'plan' %}active{% endif %}"
+         href="{{ url_for('plan') }}">{{ _("Purchase plan") }}</a>
+      <a class="{% if request.endpoint == 'settings' %}active{% endif %}"
+         href="{{ url_for('settings') }}">{{ _("Settings") }}</a>
+    </nav>
+
+    <form class="noprint" method="post"
+          action="{{ url_for('set_language', language='en') }}">
+      <label for="language">{{ _("Language") }}</label>
+      <select id="language"
+              onchange="this.form.action='/language/' + this.value; this.form.submit()">
+        <option value="en" {% if get_locale().language == 'en' %}selected{% endif %}>English</option>
+        <option value="kn" {% if get_locale().language == 'kn' %}selected{% endif %}>ಕನ್ನಡ</option>
+        <option value="hi" {% if get_locale().language == 'hi' %}selected{% endif %}>हिन्दी</option>
+        <option value="te" {% if get_locale().language == 'te' %}selected{% endif %}>తెలుగు</option>
+      </select>
+    </form>
+  </header>
+
+  <main>
+    {% with messages = get_flashed_messages(with_categories=true) %}
+      {% for category, message in messages %}
+        <p class="flash flash-{{ category }}" role="status">{{ message }}</p>
+      {% endfor %}
+    {% endwith %}
+
+    {% block content %}{% endblock %}
+  </main>
+</body>
+</html>

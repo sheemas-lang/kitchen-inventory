@@ -1,0 +1,349 @@
+# Kannada translations for PROJECT.
+# Copyright (C) 2026 ORGANIZATION
+# This file is distributed under the same license as the PROJECT project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Kitchen Inventory\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-04 17:14+0530\n"
+"PO-Revision-Date: 2026-12-04 17:14+0530\n"
+"Language: kn\n"
+"Language-Team: Kannada\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Kitchen inventory"
+msgstr "ಅಡುಗೆಮನೆಯ ದಾಸ್ತಾನು"
+
+msgid "Institutional kitchen stock"
+msgstr "ಸಂಸ್ಥೆಯ ಅಡುಗೆಮನೆಯ ದಾಸ್ತಾನು"
+
+msgid "Dashboard"
+msgstr "ಡ್ಯಾಶ್‌ಬೋರ್ಡ್"
+
+msgid "Inventory"
+msgstr "ದಾಸ್ತಾನು"
+
+msgid "Add ingredient"
+msgstr "ಪದಾರ್ಥ ಸೇರಿಸಿ"
+
+msgid "Record use"
+msgstr "ಬಳಕೆಯನ್ನು ದಾಖಲಿಸಿ"
+
+msgid "Use first"
+msgstr "ಮೊದಲು ಬಳಸಿ"
+
+msgid "Running low"
+msgstr "ದಾಸ್ತಾನು ಕಡಿಮೆಯಾಗಿದೆ"
+
+msgid "Purchase plan"
+msgstr "ಖರೀದಿ ಯೋಜನೆ"
+
+msgid "Settings"
+msgstr "ಸೆಟ್ಟಿಂಗ್‌ಗಳು"
+
+msgid "Language"
+msgstr "ಭಾಷೆ"
+
+msgid "Today in the kitchen"
+msgstr "ಇಂದು ಅಡುಗೆಮನೆಯಲ್ಲಿ"
+
+msgid "Stock, expiry, and what to buy are taken from the records, not from a handwritten estimate."
+msgstr "ದಾಸ್ತಾನು, ಅವಧಿ ಮುಗಿಯುವ ದಿನಾಂಕ ಮತ್ತು ಖರೀದಿಸಬೇಕಾದ ವಸ್ತುಗಳನ್ನು ಕೈಬರಹದ ಅಂದಾಜಿನಿಂದಲ್ಲ, ದಾಖಲೆಗಳಿಂದ ಪಡೆಯಲಾಗುತ್ತದೆ."
+
+msgid "Ingredients"
+msgstr "ಪದಾರ್ಥಗಳು"
+
+msgid "Expired or near expiry"
+msgstr "ಅವಧಿ ಮುಗಿದಿವೆ ಅಥವಾ ಮುಗಿಯುವ ಹಂತದಲ್ಲಿವೆ"
+
+msgid "At or below reorder"
+msgstr "ಮರುಆರ್ಡರ್ ಮಟ್ಟದಲ್ಲಿವೆ ಅಥವಾ ಅದಕ್ಕಿಂತ ಕಡಿಮೆಯಿವೆ"
+
+msgid "To buy"
+msgstr "ಖರೀದಿಸಬೇಕಾದವು"
+
+#, python-format
+msgid "From the last %(days)s days of use"
+msgstr "ಕಳೆದ %(days)s ದಿನಗಳ ಬಳಕೆಯ ಆಧಾರದ ಮೇಲೆ"
+
+msgid "Sample kitchen"
+msgstr "ಮಾದರಿ ಅಡುಗೆಮನೆ"
+
+msgid "This data is loaded so each part of the system can be checked by hand."
+msgstr "ವ್ಯವಸ್ಥೆಯ ಪ್ರತಿಯೊಂದು ಭಾಗವನ್ನೂ ಕೈಯಾರೆ ಪರಿಶೀಲಿಸಲು ಈ ಮಾಹಿತಿಯನ್ನು ಲೋಡ್ ಮಾಡಲಾಗಿದೆ."
+
+msgid "Milk"
+msgstr "ಹಾಲು"
+
+#, python-format
+msgid "expires in 2 days (the alert threshold is %(days)s days) and the usable stock is under the reorder level."
+msgstr "ಇನ್ನೆರಡು ದಿನಗಳಲ್ಲಿ ಅವಧಿ ಮುಗಿಯುತ್ತದೆ (ಎಚ್ಚರಿಕೆ ಮಿತಿ %(days)s ದಿನಗಳು) ಮತ್ತು ಬಳಸಬಹುದಾದ ದಾಸ್ತಾನು ಮರುಆರ್ಡರ್ ಮಟ್ಟಕ್ಕಿಂತ ಕಡಿಮೆಯಿದೆ."
+
+msgid "Tomatoes"
+msgstr "ಟೊಮ್ಯಾಟೊ"
+
+msgid "have a batch that expired yesterday. The usable stock is exactly the reorder level, so the item is flagged."
+msgstr "ನಿನ್ನೆ ಅವಧಿ ಮುಗಿದ ಒಂದು ಬ್ಯಾಚ್ ಇದೆ. ಬಳಸಬಹುದಾದ ದಾಸ್ತಾನು ಮರುಆರ್ಡರ್ ಮಟ್ಟಕ್ಕೆ ಸರಿಯಾಗಿರುವುದರಿಂದ ಈ ಪದಾರ್ಥವನ್ನು ಗುರುತಿಸಲಾಗಿದೆ."
+
+msgid "Cooking oil"
+msgstr "ಅಡುಗೆ ಎಣ್ಣೆ"
+
+msgid "has two batches. Only the one that expires within the threshold is listed under Use first."
+msgstr "ಎರಡು ಬ್ಯಾಚ್‌ಗಳಿವೆ. ನಿಗದಿತ ಮಿತಿಯೊಳಗೆ ಅವಧಿ ಮುಗಿಯುವ ಬ್ಯಾಚ್ ಮಾತ್ರ ‘ಮೊದಲು ಬಳಸಿ’ ಪಟ್ಟಿಯಲ್ಲಿ ಕಾಣಿಸುತ್ತದೆ."
+
+msgid "Rice"
+msgstr "ಅಕ್ಕಿ"
+
+msgid "had 30 kg used in the last 10 days and 10 kg left. For a 7-day plan the estimate is 21 kg, so the suggested purchase is 11 kg."
+msgstr "ಕಳೆದ 10 ದಿನಗಳಲ್ಲಿ 30 ಕೆ.ಜಿ. ಬಳಸಲಾಗಿದೆ ಮತ್ತು 10 ಕೆ.ಜಿ. ಉಳಿದಿದೆ. 7 ದಿನಗಳ ಯೋಜನೆಗೆ ಅಂದಾಜು 21 ಕೆ.ಜಿ.; ಆದ್ದರಿಂದ 11 ಕೆ.ಜಿ. ಖರೀದಿಸಲು ಸೂಚಿಸಲಾಗಿದೆ."
+
+msgid "Onions"
+msgstr "ಈರುಳ್ಳಿ"
+
+msgid "had the same use, but 25 kg is still in stock, so the suggested purchase is 0."
+msgstr "ಅದೇ ಪ್ರಮಾಣದಲ್ಲಿ ಬಳಸಲಾಗಿದೆ, ಆದರೆ ಇನ್ನೂ 25 ಕೆ.ಜಿ. ದಾಸ್ತಾನಿರುವುದರಿಂದ ಖರೀದಿಸಲು ಏನನ್ನೂ ಸೂಚಿಸಿಲ್ಲ."
+
+msgid "Salt"
+msgstr "ಉಪ್ಪು"
+
+msgid "and"
+msgstr "ಮತ್ತು"
+
+msgid "sugar"
+msgstr "ಸಕ್ಕರೆ"
+
+msgid "have no consumption, so no purchase estimate is made. Sugar expires in 10 days and is not near expiry."
+msgstr "ಬಳಕೆಯ ದಾಖಲೆ ಇಲ್ಲದ ಕಾರಣ ಖರೀದಿ ಅಂದಾಜು ಮಾಡಲಾಗಿಲ್ಲ. ಸಕ್ಕರೆಯ ಅವಧಿ 10 ದಿನಗಳಲ್ಲಿ ಮುಗಿಯುತ್ತದೆ; ಅದು ಇನ್ನೂ ಅವಧಿ ಮುಗಿಯುವ ಹಂತದಲ್ಲಿಲ್ಲ."
+
+msgid "Use these first"
+msgstr "ಇವುಗಳನ್ನು ಮೊದಲು ಬಳಸಿ"
+
+msgid "View all"
+msgstr "ಎಲ್ಲವನ್ನೂ ನೋಡಿ"
+
+msgid "Nothing is expired or near expiry."
+msgstr "ಯಾವುದೂ ಅವಧಿ ಮೀರಿಲ್ಲ ಅಥವಾ ಅವಧಿ ಮುಗಿಯುವ ಹಂತದಲ್ಲಿಲ್ಲ."
+
+msgid "usable"
+msgstr "ಬಳಸಬಹುದಾದದ್ದು"
+
+msgid "reorder"
+msgstr "ಮರುಆರ್ಡರ್"
+
+msgid "No ingredient is at or below its reorder level."
+msgstr "ಯಾವುದೇ ಪದಾರ್ಥದ ದಾಸ್ತಾನು ಮರುಆರ್ಡರ್ ಮಟ್ಟಕ್ಕಿಂತ ಕಡಿಮೆಯಿಲ್ಲ."
+
+msgid "Suggested purchases"
+msgstr "ಖರೀದಿಗೆ ಸೂಚಿಸಲಾದವು"
+
+msgid "Open the plan"
+msgstr "ಯೋಜನೆ ತೆರೆಯಿರಿ"
+
+msgid "Buy"
+msgstr "ಖರೀದಿಸಿ"
+
+msgid "No purchase is suggested from recent use. Open the plan to see items with no estimate."
+msgstr "ಇತ್ತೀಚಿನ ಬಳಕೆಯ ಆಧಾರದ ಮೇಲೆ ಖರೀದಿಗೆ ಏನನ್ನೂ ಸೂಚಿಸಿಲ್ಲ. ಅಂದಾಜು ಇಲ್ಲದ ಪದಾರ್ಥಗಳನ್ನು ನೋಡಲು ಯೋಜನೆ ತೆರೆಯಿರಿ."
+
+#, python-format
+msgid "Batches that are expired, or that expire within %(days)s days, listed with the earliest expiry first. In-date batches are left off this list."
+msgstr "ಅವಧಿ ಮುಗಿದ ಅಥವಾ %(days)s ದಿನಗಳೊಳಗೆ ಅವಧಿ ಮುಗಿಯುವ ಬ್ಯಾಚ್‌ಗಳನ್ನು ಬೇಗ ಅವಧಿ ಮುಗಿಯುವ ಕ್ರಮದಲ್ಲಿ ತೋರಿಸಲಾಗಿದೆ. ಅವಧಿ ಮುಗಿಯದ ಬ್ಯಾಚ್‌ಗಳನ್ನು ಈ ಪಟ್ಟಿಯಲ್ಲಿ ಸೇರಿಸಿಲ್ಲ."
+
+msgid "Ingredient"
+msgstr "ಪದಾರ್ಥ"
+
+msgid "Quantity"
+msgstr "ಪ್ರಮಾಣ"
+
+msgid "Purchased"
+msgstr "ಖರೀದಿಸಿದ ದಿನಾಂಕ"
+
+msgid "Expires"
+msgstr "ಅವಧಿ ಮುಗಿಯುವ ದಿನಾಂಕ"
+
+msgid "Status"
+msgstr "ಸ್ಥಿತಿ"
+
+msgid "Nothing needs to be used first."
+msgstr "ಮೊದಲು ಬಳಸಬೇಕಾದುದೇನೂ ಇಲ್ಲ."
+
+msgid "Usable stock leaves out expired batches. Dates shown are the earliest batch still on the shelf."
+msgstr "ಬಳಸಬಹುದಾದ ದಾಸ್ತಾನಿನಲ್ಲಿ ಅವಧಿ ಮುಗಿದ ಬ್ಯಾಚ್‌ಗಳನ್ನು ಸೇರಿಸಲಾಗುವುದಿಲ್ಲ. ತೋರಿಸಿರುವ ದಿನಾಂಕವು ಇನ್ನೂ ಇರುವ ಬ್ಯಾಚ್‌ಗಳಲ್ಲಿ ಬೇಗ ಅವಧಿ ಮುಗಿಯುವುದಾಗಿದೆ."
+
+msgid "Usable"
+msgstr "ಬಳಸಬಹುದಾದದ್ದು"
+
+msgid "On shelf"
+msgstr "ದಾಸ್ತಾನಿನಲ್ಲಿರುವುದು"
+
+msgid "Reorder"
+msgstr "ಮರುಆರ್ಡರ್"
+
+msgid "Earliest expiry"
+msgstr "ಅತ್ಯಂತ ಹತ್ತಿರದ ಅವಧಿ ಮುಕ್ತಾಯ"
+
+msgid "No ingredients yet."
+msgstr "ಇನ್ನೂ ಯಾವುದೇ ಪದಾರ್ಥಗಳಿಲ್ಲ."
+
+msgid "Add the first one"
+msgstr "ಮೊದಲ ಪದಾರ್ಥವನ್ನು ಸೇರಿಸಿ"
+
+msgid "or load the sample kitchen from Settings."
+msgstr "ಅಥವಾ ಸೆಟ್ಟಿಂಗ್‌ಗಳಿಂದ ಮಾದರಿ ಅಡುಗೆಮನೆಯನ್ನು ಲೋಡ್ ಮಾಡಿ."
+
+msgid "Reorder level"
+msgstr "ಮರುಆರ್ಡರ್ ಮಟ್ಟ"
+
+msgid "Use the earliest expiry first."
+msgstr "ಅವಧಿ ಬೇಗ ಮುಗಿಯುವುದನ್ನು ಮೊದಲು ಬಳಸಿ."
+
+msgid "Stock batches"
+msgstr "ದಾಸ್ತಾನು ಬ್ಯಾಚ್‌ಗಳು"
+
+msgid "Batch"
+msgstr "ಬ್ಯಾಚ್"
+
+msgid "Edit"
+msgstr "ತಿದ್ದುಪಡಿ"
+
+msgid "Delete this batch?"
+msgstr "ಈ ಬ್ಯಾಚ್ ಅಳಿಸಬೇಕೆ?"
+
+msgid "Delete"
+msgstr "ಅಳಿಸಿ"
+
+msgid "No batches. Add one below."
+msgstr "ಯಾವುದೇ ಬ್ಯಾಚ್‌ಗಳಿಲ್ಲ. ಕೆಳಗೆ ಒಂದನ್ನು ಸೇರಿಸಿ."
+
+msgid "Add a purchase"
+msgstr "ಖರೀದಿಯನ್ನು ಸೇರಿಸಿ"
+
+msgid "Purchase date"
+msgstr "ಖರೀದಿಸಿದ ದಿನಾಂಕ"
+
+msgid "Expiry date"
+msgstr "ಅವಧಿ ಮುಗಿಯುವ ದಿನಾಂಕ"
+
+msgid "Add batch"
+msgstr "ಬ್ಯಾಚ್ ಸೇರಿಸಿ"
+
+msgid "Edit ingredient"
+msgstr "ಪದಾರ್ಥ ತಿದ್ದುಪಡಿ"
+
+msgid "Name"
+msgstr "ಹೆಸರು"
+
+msgid "Unit"
+msgstr "ಅಳತೆಯ ಘಟಕ"
+
+msgid "Save changes"
+msgstr "ಬದಲಾವಣೆಗಳನ್ನು ಉಳಿಸಿ"
+
+msgid "Delete this ingredient, its batches, and its history?"
+msgstr "ಈ ಪದಾರ್ಥ, ಅದರ ಬ್ಯಾಚ್‌ಗಳು ಮತ್ತು ಬಳಕೆಯ ಇತಿಹಾಸವನ್ನು ಅಳಿಸಬೇಕೆ?"
+
+msgid "Delete ingredient"
+msgstr "ಪದಾರ್ಥ ಅಳಿಸಿ"
+
+msgid "Recent use"
+msgstr "ಇತ್ತೀಚಿನ ಬಳಕೆ"
+
+msgid "No consumption recorded yet, so a purchase estimate cannot be made."
+msgstr "ಬಳಕೆಯನ್ನು ಇನ್ನೂ ದಾಖಲಿಸಿಲ್ಲ. ಆದ್ದರಿಂದ ಖರೀದಿ ಅಂದಾಜು ಮಾಡಲು ಸಾಧ್ಯವಿಲ್ಲ."
+
+msgid "Enter the name, the quantity just purchased, and when that batch expires."
+msgstr "ಹೆಸರು, ಈಗಷ್ಟೇ ಖರೀದಿಸಿದ ಪ್ರಮಾಣ ಮತ್ತು ಆ ಬ್ಯಾಚ್‌ನ ಅವಧಿ ಮುಗಿಯುವ ದಿನಾಂಕವನ್ನು ನಮೂದಿಸಿ."
+
+msgid "Ingredient name"
+msgstr "ಪದಾರ್ಥದ ಹೆಸರು"
+
+msgid "e.g. 10"
+msgstr "ಉದಾ. 10"
+
+msgid "kg, L, pcs"
+msgstr "ಕೆ.ಜಿ., ಲೀ., ಸಂಖ್ಯೆ"
+
+msgid "Flag when usable stock is at or below this"
+msgstr "ಬಳಸಬಹುದಾದ ದಾಸ್ತಾನು ಈ ಮಟ್ಟಕ್ಕೆ ಅಥವಾ ಅದಕ್ಕಿಂತ ಕಡಿಮೆಯಾದಾಗ ಗುರುತಿಸಿ"
+
+msgid "The expiry date cannot be earlier than the purchase date. Later purchases of the same ingredient are added as extra batches from its page."
+msgstr "ಅವಧಿ ಮುಗಿಯುವ ದಿನಾಂಕವು ಖರೀದಿ ದಿನಾಂಕಕ್ಕಿಂತ ಮುಂಚಿನದಾಗಿರಬಾರದು. ಅದೇ ಪದಾರ್ಥದ ನಂತರದ ಖರೀದಿಗಳನ್ನು ಅದರ ಪುಟದಿಂದ ಹೆಚ್ಚುವರಿ ಬ್ಯಾಚ್‌ಗಳಾಗಿ ಸೇರಿಸಬಹುದು."
+
+msgid "Save ingredient"
+msgstr "ಪದಾರ್ಥ ಉಳಿಸಿ"
+
+msgid "An ingredient is flagged when usable stock is at or below its reorder level. Expired quantity is not counted as usable."
+msgstr "ಬಳಸಬಹುದಾದ ದಾಸ್ತಾನು ಮರುಆರ್ಡರ್ ಮಟ್ಟಕ್ಕೆ ಅಥವಾ ಅದಕ್ಕಿಂತ ಕಡಿಮೆಯಾದಾಗ ಪದಾರ್ಥವನ್ನು ಗುರುತಿಸಲಾಗುತ್ತದೆ. ಅವಧಿ ಮುಗಿದ ಪ್ರಮಾಣವನ್ನು ಬಳಸಬಹುದಾದ ದಾಸ್ತಾನಿನಲ್ಲಿ ಎಣಿಸುವುದಿಲ್ಲ."
+
+#, python-format
+msgid "For each ingredient with use in the last %(lookback)s days, average daily use is that total divided by %(lookback)s. The estimate is the average times %(planning)s days. Suggested purchase is the estimate minus usable stock, or zero if the stock already covers it. Saved on %(date)s."
+msgstr "ಕಳೆದ %(lookback)s ದಿನಗಳಲ್ಲಿ ಬಳಕೆಯಾದ ಪ್ರತಿಯೊಂದು ಪದಾರ್ಥಕ್ಕೂ, ಒಟ್ಟು ಬಳಕೆಯನ್ನು %(lookback)sರಿಂದ ಭಾಗಿಸಿ ಸರಾಸರಿ ದೈನಂದಿನ ಬಳಕೆಯನ್ನು ಲೆಕ್ಕಿಸಲಾಗುತ್ತದೆ. ಅಂದಾಜು ಎಂದರೆ ಆ ಸರಾಸರಿಯನ್ನು %(planning)s ದಿನಗಳಿಂದ ಗುಣಿಸಿದ ಪ್ರಮಾಣ. ಬಳಸಬಹುದಾದ ದಾಸ್ತಾನನ್ನು ಅಂದಾಜಿನಿಂದ ಕಡಿತಗೊಳಿಸಿ ಖರೀದಿ ಪ್ರಮಾಣ ಸೂಚಿಸಲಾಗುತ್ತದೆ; ದಾಸ್ತಾನು ಸಾಕಿದ್ದರೆ ಶೂನ್ಯ. ಉಳಿಸಿದ ದಿನಾಂಕ: %(date)s."
+
+msgid "Buy 0"
+msgstr "0 ಖರೀದಿಸಿ"
+
+msgid "No estimate"
+msgstr "ಅಂದಾಜಿಲ್ಲ"
+
+#, python-format
+msgid "%(total)s %(unit)s used in %(days)s days"
+msgstr "%(days)s ದಿನಗಳಲ್ಲಿ %(total)s %(unit)s ಬಳಸಲಾಗಿದೆ"
+
+msgid "per day"
+msgstr "ದಿನಕ್ಕೆ"
+
+#, python-format
+msgid "Over %(days)s days that is %(quantity)s %(unit)s."
+msgstr "%(days)s ದಿನಗಳಿಗೆ ಅದು %(quantity)s %(unit)s ಆಗುತ್ತದೆ."
+
+#, python-format
+msgid "Usable stock is %(quantity)s %(unit)s,"
+msgstr "ಬಳಸಬಹುದಾದ ದಾಸ್ತಾನು %(quantity)s %(unit)s ಇದೆ,"
+
+#, python-format
+msgid "so buy %(quantity)s %(unit)s."
+msgstr "ಆದ್ದರಿಂದ %(quantity)s %(unit)s ಖರೀದಿಸಿ."
+
+msgid "Add ingredients before generating a plan."
+msgstr "ಯೋಜನೆ ರಚಿಸುವ ಮೊದಲು ಪದಾರ್ಥಗಳನ್ನು ಸೇರಿಸಿ."
+
+msgid "These three values, plus each ingredient's reorder level, are the checks the kitchen can change."
+msgstr "ಈ ಮೂರು ಮೌಲ್ಯಗಳು ಮತ್ತು ಪ್ರತಿಯೊಂದು ಪದಾರ್ಥದ ಮರುಆರ್ಡರ್ ಮಟ್ಟವನ್ನು ಅಡುಗೆಮನೆ ಬದಲಾಯಿಸಬಹುದು."
+
+msgid "Expiry alert threshold (days)"
+msgstr "ಅವಧಿ ಮುಕ್ತಾಯ ಎಚ್ಚರಿಕೆ ಮಿತಿ (ದಿನಗಳು)"
+
+msgid "Consumption look-back period (days)"
+msgstr "ಬಳಕೆಯನ್ನು ಪರಿಶೀಲಿಸುವ ಹಿಂದಿನ ಅವಧಿ (ದಿನಗಳು)"
+
+msgid "Planning period (days)"
+msgstr "ಯೋಜನಾ ಅವಧಿ (ದಿನಗಳು)"
+
+msgid "A batch is near expiry when the days left are at most the threshold. The purchase estimate uses consumption inside the look-back period and projects it across the planning period."
+msgstr "ಉಳಿದಿರುವ ದಿನಗಳು ನಿಗದಿತ ಮಿತಿಗಿಂತ ಕಡಿಮೆ ಅಥವಾ ಸಮನಾಗಿದ್ದರೆ ಬ್ಯಾಚ್ ಅವಧಿ ಮುಗಿಯುವ ಹಂತದಲ್ಲಿದೆ. ಖರೀದಿ ಅಂದಾಜು ಹಿಂದಿನ ಅವಧಿಯ ಬಳಕೆಯನ್ನು ಆಧರಿಸಿ ಯೋಜನಾ ಅವಧಿಗೆ ಲೆಕ್ಕಿಸಲಾಗುತ್ತದೆ."
+
+msgid "Save settings"
+msgstr "ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಉಳಿಸಿ"
+
+msgid "Sample data"
+msgstr "ಮಾದರಿ ಮಾಹಿತಿ"
+
+msgid "Reload the sample kitchen used in the report example, or clear every ingredient and start empty. Settings above are kept."
+msgstr "ವರದಿಯ ಉದಾಹರಣೆಯಲ್ಲಿ ಬಳಸಿದ ಮಾದರಿ ಅಡುಗೆಮನೆಯನ್ನು ಮತ್ತೆ ಲೋಡ್ ಮಾಡಿ, ಅಥವಾ ಎಲ್ಲಾ ಪದಾರ್ಥಗಳನ್ನು ತೆರವುಗೊಳಿಸಿ ಖಾಲಿಯಾಗಿ ಪ್ರಾರಂಭಿಸಿ. ಮೇಲಿನ ಸೆಟ್ಟಿಂಗ್‌ಗಳು ಉಳಿಯುತ್ತವೆ."
+
+msgid "Replace all kitchen records with the sample kitchen?"
+msgstr "ಎಲ್ಲಾ ಅಡುಗೆಮನೆಯ ದಾಖಲೆಗಳನ್ನು ಮಾದರಿ ಅಡುಗೆಮನೆಯಿಂದ ಬದಲಾಯಿಸಬೇಕೆ?"
+
+msgid "Reload sample kitchen"
+msgstr "ಮಾದರಿ ಅಡುಗೆಮನೆಯನ್ನು ಮತ್ತೆ ಲೋಡ್ ಮಾಡಿ"
+
+msgid "Delete all ingredients, stock, use, and plans?"
+msgstr "ಎಲ್ಲಾ ಪದಾರ್ಥಗಳು, ದಾಸ್ತಾನು, ಬಳಕೆಯ ದಾಖಲೆಗಳು ಮತ್ತು ಯೋಜನೆಗಳನ್ನು ಅಳಿಸಬೇಕೆ?"
+
+msgid "Clear all records"
+msgstr "ಎಲ್ಲಾ ದಾಖಲೆಗಳನ್ನು ತೆರವುಗೊಳಿಸಿ"

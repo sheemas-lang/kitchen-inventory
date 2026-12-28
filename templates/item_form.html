@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% block title %}{{ _("Add ingredient") }} · {{ _("Kitchen inventory") }}{% endblock %}
+{% block content %}
+<section class="page-head">
+  <div>
+    <h1>{{ _("Add ingredient") }}</h1>
+    <p class="lede">{{ _("Enter the name, the quantity just purchased, and when that batch expires.") }}</p>
+  </div>
+</section>
+
+{% if error %}
+  <p class="flash flash-error" role="alert">{{ error }}</p>
+{% endif %}
+
+<form class="stack" method="post" action="{{ url_for('new_item') }}">
+  <label>{{ _("Ingredient name") }}
+    <input name="item_name" value="{{ form.item_name }}" maxlength="80" autofocus>
+  </label>
+  <div class="fields">
+    <label>{{ _("Quantity") }}
+      <input name="quantity" inputmode="decimal" value="{{ form.quantity }}" placeholder="{{ _('e.g. 10') }}">
+    </label>
+    <label>{{ _("Unit") }}
+      <input name="unit" value="{{ form.unit }}" maxlength="20" placeholder="{{ _('kg, L, pcs') }}">
+    </label>
+    <label>{{ _("Reorder level") }}
+      <input name="reorder_level" inputmode="decimal" value="{{ form.reorder_level }}" placeholder="{{ _('Flag when usable stock is at or below this') }}">
+    </label>
+  </div>
+  <div class="fields">
+    <label>{{ _("Purchase date") }}
+      <input type="date" name="purchase_date" value="{{ form.purchase_date }}">
+    </label>
+    <label>{{ _("Expiry date") }}
+      <input type="date" name="expiry_date" value="{{ form.expiry_date }}">
+    </label>
+  </div>
+  <p class="hint">{{ _("The expiry date cannot be earlier than the purchase date. Later purchases of the same ingredient are added as extra batches from its page.") }}</p>
+  <button class="btn" type="submit">{{ _("Save ingredient") }}</button>
+</form>
+{% endblock %}

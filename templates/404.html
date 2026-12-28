@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}Not found · Kitchen inventory{% endblock %}
+{% block content %}
+<section class="page-head">
+  <div>
+    <h1>That page is not in the kitchen</h1>
+    <p class="lede"><a href="{{ url_for('dashboard') }}">Back to the dashboard</a></p>
+  </div>
+</section>
+{% endblock %}

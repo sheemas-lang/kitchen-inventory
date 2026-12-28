@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block title %}{{ _("Running low") }} · {{ _("Kitchen inventory") }}{% endblock %}
+{% block content %}
+<section class="page-head">
+  <div>
+    <h1>{{ _("Running low") }}</h1>
+    <p class="lede">{{ _("An ingredient is flagged when usable stock is at or below its reorder level. Expired quantity is not counted as usable.") }}</p>
+  </div>
+</section>
+
+{% if items %}
+<div class="table-wrap">
+  <table>
+    <thead>
+      <tr>
+        <th>{{ _("Ingredient") }}</th>
+        <th>{{ _("Usable") }}</th>
+        <th>{{ _("Reorder level") }}</th>
+        <th></th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for item in items %}
+      <tr>
+        <td><a href="{{ url_for('item_detail', item_id=item.item_id) }}">{{ item.item_name }}</a></td>
+        <td>{{ item.usable|qty }} {{ item.unit }}</td>
+        <td>{{ item.reorder_level|qty }} {{ item.unit }}</td>
+        <td>{{ _(item.note) }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% else %}
+  <p class="empty">{{ _("No ingredient is at or below its reorder level.") }}</p>
+{% endif %}
+{% endblock %}

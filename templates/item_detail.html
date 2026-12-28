@@ -1,0 +1,108 @@
+{% extends "base.html" %}
+{% block title %}{{ item.item_name }} · {{ _("Kitchen inventory") }}{% endblock %}
+{% block content %}
+<section class="page-head">
+  <div>
+    <h1>{{ item.item_name }}</h1>
+    <p class="lede">{{ _("Reorder level") }} {{ item.reorder_level|qty }} {{ item.unit }}. {{ _("Use the earliest expiry first.") }}</p>
+  </div>
+  <a class="btn" href="{{ url_for('consume', item=item.item_id) }}">{{ _("Record use") }}</a>
+</section>
+
+<section class="panel">
+  <h2>{{ _("Stock batches") }}</h2>
+  {% if batches %}
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>{{ _("Batch") }}</th>
+          <th>{{ _("Quantity") }}</th>
+          <th>{{ _("Purchased") }}</th>
+          <th>{{ _("Expires") }}</th>
+          <th>{{ _("Status") }}</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for batch in batches %}
+        <tr>
+          <td>#{{ batch.batch_id }}</td>
+          <td>{{ batch.quantity|qty }} {{ item.unit }}</td>
+          <td>{{ batch.purchase_date|dmy }}</td>
+          <td>{{ batch.expiry_date|dmy }}<br><span class="muted">{{ _(batch.days_label) }}</span></td>
+          <td>
+            <span class="badge badge-{{ batch.status|replace('_', '-') }}">
+              {{ _(batch.status|replace('_', ' ')) }}
+            </span>
+          </td>
+          <td class="actions">
+            <a href="{{ url_for('batch_edit', batch_id=batch.batch_id) }}">{{ _("Edit") }}</a>
+            <form method="post" action="{{ url_for('delete_batch_route', batch_id=batch.batch_id) }}" onsubmit="return confirm('{{ _("Delete this batch?") }}');">
+              <button class="link danger" type="submit">{{ _("Delete") }}</button>
+            </form>
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  {% else %}
+    <p class="empty">{{ _("No batches. Add one below.") }}</p>
+  {% endif %}
+</section>
+
+<div class="split">
+  <section class="panel">
+    <h2>{{ _("Add a purchase") }}</h2>
+    {% if batch_error %}<p class="flash flash-error" role="alert">{{ batch_error }}</p>{% endif %}
+    <form class="stack" method="post" action="{{ url_for('add_batch_route', item_id=item.item_id) }}">
+      <label>{{ _("Quantity") }}
+        <input name="quantity" inputmode="decimal" value="{{ batch_form.quantity }}">
+      </label>
+      <label>{{ _("Purchase date") }}
+        <input type="date" name="purchase_date" value="{{ batch_form.purchase_date }}">
+      </label>
+      <label>{{ _("Expiry date") }}
+        <input type="date" name="expiry_date" value="{{ batch_form.expiry_date }}">
+      </label>
+      <button class="btn" type="submit">{{ _("Add batch") }}</button>
+    </form>
+  </section>
+  <section class="panel">
+    <h2>{{ _("Edit ingredient") }}</h2>
+    {% if item_error %}<p class="flash flash-error" role="alert">{{ item_error }}</p>{% endif %}
+    <form class="stack" method="post" action="{{ url_for('update_item_route', item_id=item.item_id) }}">
+      <label>{{ _("Name") }}
+        <input name="item_name" value="{{ item_form.item_name }}">
+      </label>
+      <label>{{ _("Unit") }}
+        <input name="unit" value="{{ item_form.unit }}">
+      </label>
+      <label>{{ _("Reorder level") }}
+        <input name="reorder_level" inputmode="decimal" value="{{ item_form.reorder_level }}">
+      </label>
+      <button class="btn" type="submit">{{ _("Save changes") }}</button>
+    </form>
+    <form method="post" action="{{ url_for('delete_item_route', item_id=item.item_id) }}" onsubmit="return confirm('{{ _("Delete this ingredient, its batches, and its history?") }}');">
+      <button class="btn danger" type="submit">{{ _("Delete ingredient") }}</button>
+    </form>
+  </section>
+</div>
+
+<section class="panel">
+  <h2>{{ _("Recent use") }}</h2>
+  {% if history %}
+  <ul class="plain">
+    {% for row in history %}
+      <li>
+        <span>{{ row.consumption_date|dmy }}</span>
+        <span>{{ row.quantity_used|qty }} {{ item.unit }}</span>
+      </li>
+    {% endfor %}
+  </ul>
+  {% else %}
+    <p class="empty">{{ _("No consumption recorded yet, so a purchase estimate cannot be made.") }}</p>
+  {% endif %}
+</section>
+{% endblock %}

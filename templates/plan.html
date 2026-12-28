@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block title %}{{ _("Purchase plan") }} · {{ _("Kitchen inventory") }}{% endblock %}
+{% block content %}
+<section class="page-head">
+  <div>
+    <h1>{{ _("Purchase plan") }}</h1>
+    <p class="lede">
+      {{ _("For each ingredient with use in the last %(lookback)s days, average daily use is that total divided by %(lookback)s. The estimate is the average times %(planning)s days. Suggested purchase is the estimate minus usable stock, or zero if the stock already covers it. Saved on %(date)s.", lookback=settings.lookback_days, planning=settings.planning_days, date=today|dmy) }}
+    </p>
+  </div>
+</section>
+
+{% if plans %}
+<div class="cards">
+  {% for plan in plans %}
+  <article class="panel plan-card">
+    <div class="panel-head">
+      <h2><a href="{{ url_for('item_detail', item_id=plan.item_id) }}">{{ plan.item_name }}</a></h2>
+      {% if plan.needs_purchase %}
+        <span class="badge badge-low">{{ _("Buy") }} {{ plan.suggested_quantity|qty }} {{ plan.unit }}</span>
+      {% elif plan.has_estimate %}
+        <span class="badge badge-ok">{{ _("Buy 0") }}</span>
+      {% else %}
+        <span class="badge badge-muted">{{ _("No estimate") }}</span>
+      {% endif %}
+    </div>
+    {% if plan.has_estimate %}
+      <p class="math">
+        {{ _("%(total)s %(unit)s used in %(days)s days", total=plan.total_consumed|qty, unit=plan.unit, days=plan.lookback_days) }}
+        = {{ plan.avg_daily|qty }} {{ _("per day") }}.
+        {{ _("Over %(days)s days that is %(quantity)s %(unit)s.", days=plan.planning_days, quantity=plan.estimated_requirement|qty, unit=plan.unit) }}
+        {{ _("Usable stock is %(quantity)s %(unit)s,", quantity=plan.usable_stock|qty, unit=plan.unit) }}
+        {{ _("so buy %(quantity)s %(unit)s.", quantity=plan.suggested_quantity|qty, unit=plan.unit) }}
+      </p>
+    {% else %}
+      <p>{{ _(plan.message) }}</p>
+    {% endif %}
+  </article>
+  {% endfor %}
+</div>
+{% else %}
+  <p class="empty">{{ _("Add ingredients before generating a plan.") }}</p>
+{% endif %}
+{% endblock %}

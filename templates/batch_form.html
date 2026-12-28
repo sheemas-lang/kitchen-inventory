@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}Edit batch · Kitchen inventory{% endblock %}
+{% block content %}
+<section class="page-head">
+  <div>
+    <h1>Edit batch #{{ batch.batch_id }}</h1>
+    <p class="lede">{{ batch.item_name }}. Use this to correct a quantity or a date. Recording use is the normal way to reduce stock.</p>
+  </div>
+</section>
+{% if error %}
+  <p class="flash flash-error" role="alert">{{ error }}</p>
+{% endif %}
+<form class="stack" method="post">
+  <label>Quantity ({{ batch.unit }})
+    <input name="quantity" inputmode="decimal" value="{{ form.quantity }}">
+  </label>
+  <label>Purchase date
+    <input type="date" name="purchase_date" value="{{ form.purchase_date }}">
+  </label>
+  <label>Expiry date
+    <input type="date" name="expiry_date" value="{{ form.expiry_date }}">
+  </label>
+  <button class="btn" type="submit">Save batch</button>
+  <a href="{{ url_for('item_detail', item_id=batch.item_id) }}">Back to {{ batch.item_name }}</a>
+</form>
+{% endblock %}

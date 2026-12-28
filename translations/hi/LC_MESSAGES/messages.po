@@ -1,0 +1,349 @@
+# Hindi translations for PROJECT.
+# Copyright (C) 2026 ORGANIZATION
+# This file is distributed under the same license as the PROJECT project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Kitchen Inventory\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-04 17:14+0530\n"
+"PO-Revision-Date: 2026-12-04 17:14+0530\n"
+"Language: hi\n"
+"Language-Team: Hindi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Kitchen inventory"
+msgstr "रसोई का भंडार"
+
+msgid "Institutional kitchen stock"
+msgstr "संस्थागत रसोई का भंडार"
+
+msgid "Dashboard"
+msgstr "डैशबोर्ड"
+
+msgid "Inventory"
+msgstr "भंडार"
+
+msgid "Add ingredient"
+msgstr "सामग्री जोड़ें"
+
+msgid "Record use"
+msgstr "उपयोग दर्ज करें"
+
+msgid "Use first"
+msgstr "पहले इस्तेमाल करें"
+
+msgid "Running low"
+msgstr "भंडार कम हो रहा है"
+
+msgid "Purchase plan"
+msgstr "खरीद योजना"
+
+msgid "Settings"
+msgstr "सेटिंग्स"
+
+msgid "Language"
+msgstr "भाषा"
+
+msgid "Today in the kitchen"
+msgstr "आज रसोई में"
+
+msgid "Stock, expiry, and what to buy are taken from the records, not from a handwritten estimate."
+msgstr "भंडार, समाप्ति और क्या खरीदना है, यह जानकारी हाथ से लिखे अनुमान से नहीं, बल्कि रिकॉर्ड से ली जाती है।"
+
+msgid "Ingredients"
+msgstr "सामग्री"
+
+msgid "Expired or near expiry"
+msgstr "समाप्त या समाप्ति के करीब"
+
+msgid "At or below reorder"
+msgstr "पुनः ऑर्डर स्तर पर या उससे कम"
+
+msgid "To buy"
+msgstr "खरीदना है"
+
+#, python-format
+msgid "From the last %(days)s days of use"
+msgstr "पिछले %(days)s दिनों के उपयोग के आधार पर"
+
+msgid "Sample kitchen"
+msgstr "नमूना रसोई"
+
+msgid "This data is loaded so each part of the system can be checked by hand."
+msgstr "सिस्टम के हर हिस्से को हाथ से जाँचने के लिए यह डेटा लोड किया गया है।"
+
+msgid "Milk"
+msgstr "दूध"
+
+#, python-format
+msgid "expires in 2 days (the alert threshold is %(days)s days) and the usable stock is under the reorder level."
+msgstr "2 दिनों में समाप्त होगा (चेतावनी सीमा %(days)s दिन है) और उपयोग योग्य भंडार पुनः ऑर्डर स्तर से कम है।"
+
+msgid "Tomatoes"
+msgstr "टमाटर"
+
+msgid "have a batch that expired yesterday. The usable stock is exactly the reorder level, so the item is flagged."
+msgstr "का एक बैच कल समाप्त हो गया। उपयोग योग्य भंडार ठीक पुनः ऑर्डर स्तर पर है, इसलिए इसे चिह्नित किया गया है।"
+
+msgid "Cooking oil"
+msgstr "खाना पकाने का तेल"
+
+msgid "has two batches. Only the one that expires within the threshold is listed under Use first."
+msgstr "के दो बैच हैं। केवल सीमा के भीतर समाप्त होने वाला बैच ‘पहले इस्तेमाल करें’ में दिखता है।"
+
+msgid "Rice"
+msgstr "चावल"
+
+msgid "had 30 kg used in the last 10 days and 10 kg left. For a 7-day plan the estimate is 21 kg, so the suggested purchase is 11 kg."
+msgstr "के पिछले 10 दिनों में 30 किलोग्राम इस्तेमाल हुए और 10 किलोग्राम बचे हैं। 7-दिन की योजना के लिए अनुमान 21 किलोग्राम है, इसलिए 11 किलोग्राम खरीदने का सुझाव है।"
+
+msgid "Onions"
+msgstr "प्याज़"
+
+msgid "had the same use, but 25 kg is still in stock, so the suggested purchase is 0."
+msgstr "का उपयोग भी उतना ही हुआ, लेकिन अभी 25 किलोग्राम भंडार में है, इसलिए खरीद की मात्रा 0 सुझाई गई है।"
+
+msgid "Salt"
+msgstr "नमक"
+
+msgid "and"
+msgstr "और"
+
+msgid "sugar"
+msgstr "चीनी"
+
+msgid "have no consumption, so no purchase estimate is made. Sugar expires in 10 days and is not near expiry."
+msgstr "का उपयोग दर्ज नहीं है, इसलिए खरीद का अनुमान नहीं लगाया गया। चीनी 10 दिनों में समाप्त होगी और अभी समाप्ति के करीब नहीं है।"
+
+msgid "Use these first"
+msgstr "इन्हें पहले इस्तेमाल करें"
+
+msgid "View all"
+msgstr "सभी देखें"
+
+msgid "Nothing is expired or near expiry."
+msgstr "कुछ भी समाप्त या समाप्ति के करीब नहीं है।"
+
+msgid "usable"
+msgstr "उपयोग योग्य"
+
+msgid "reorder"
+msgstr "पुनः ऑर्डर"
+
+msgid "No ingredient is at or below its reorder level."
+msgstr "कोई भी सामग्री अपने पुनः ऑर्डर स्तर पर या उससे नीचे नहीं है।"
+
+msgid "Suggested purchases"
+msgstr "सुझाई गई खरीदारी"
+
+msgid "Open the plan"
+msgstr "योजना खोलें"
+
+msgid "Buy"
+msgstr "खरीदें"
+
+msgid "No purchase is suggested from recent use. Open the plan to see items with no estimate."
+msgstr "हाल के उपयोग के आधार पर कोई खरीदारी सुझाई नहीं गई। जिन वस्तुओं का अनुमान नहीं है, उन्हें देखने के लिए योजना खोलें।"
+
+#, python-format
+msgid "Batches that are expired, or that expire within %(days)s days, listed with the earliest expiry first. In-date batches are left off this list."
+msgstr "समाप्त हो चुके या %(days)s दिनों के भीतर समाप्त होने वाले बैच पहले समाप्ति के क्रम में दिखाए गए हैं। जिन बैचों की अवधि बाकी है, वे इस सूची में नहीं हैं।"
+
+msgid "Ingredient"
+msgstr "सामग्री"
+
+msgid "Quantity"
+msgstr "मात्रा"
+
+msgid "Purchased"
+msgstr "खरीद की तारीख"
+
+msgid "Expires"
+msgstr "समाप्ति की तारीख"
+
+msgid "Status"
+msgstr "स्थिति"
+
+msgid "Nothing needs to be used first."
+msgstr "पहले इस्तेमाल करने के लिए कुछ नहीं है।"
+
+msgid "Usable stock leaves out expired batches. Dates shown are the earliest batch still on the shelf."
+msgstr "उपयोग योग्य भंडार में समाप्त बैच शामिल नहीं होते। दिखाई गई तारीख शेल्फ पर मौजूद बैचों में सबसे पहले समाप्त होने वाले बैच की है।"
+
+msgid "Usable"
+msgstr "उपयोग योग्य"
+
+msgid "On shelf"
+msgstr "शेल्फ पर"
+
+msgid "Reorder"
+msgstr "पुनः ऑर्डर"
+
+msgid "Earliest expiry"
+msgstr "सबसे नज़दीकी समाप्ति"
+
+msgid "No ingredients yet."
+msgstr "अभी कोई सामग्री नहीं है।"
+
+msgid "Add the first one"
+msgstr "पहली सामग्री जोड़ें"
+
+msgid "or load the sample kitchen from Settings."
+msgstr "या सेटिंग्स से नमूना रसोई लोड करें।"
+
+msgid "Reorder level"
+msgstr "पुनः ऑर्डर स्तर"
+
+msgid "Use the earliest expiry first."
+msgstr "जिसकी अवधि पहले समाप्त हो, उसे पहले इस्तेमाल करें।"
+
+msgid "Stock batches"
+msgstr "भंडार के बैच"
+
+msgid "Batch"
+msgstr "बैच"
+
+msgid "Edit"
+msgstr "बदलें"
+
+msgid "Delete this batch?"
+msgstr "यह बैच हटाएँ?"
+
+msgid "Delete"
+msgstr "हटाएँ"
+
+msgid "No batches. Add one below."
+msgstr "कोई बैच नहीं है। नीचे एक जोड़ें।"
+
+msgid "Add a purchase"
+msgstr "खरीद जोड़ें"
+
+msgid "Purchase date"
+msgstr "खरीद की तारीख"
+
+msgid "Expiry date"
+msgstr "समाप्ति की तारीख"
+
+msgid "Add batch"
+msgstr "बैच जोड़ें"
+
+msgid "Edit ingredient"
+msgstr "सामग्री बदलें"
+
+msgid "Name"
+msgstr "नाम"
+
+msgid "Unit"
+msgstr "इकाई"
+
+msgid "Save changes"
+msgstr "बदलाव सहेजें"
+
+msgid "Delete this ingredient, its batches, and its history?"
+msgstr "यह सामग्री, इसके बैच और इसका इतिहास हटाएँ?"
+
+msgid "Delete ingredient"
+msgstr "सामग्री हटाएँ"
+
+msgid "Recent use"
+msgstr "हाल का उपयोग"
+
+msgid "No consumption recorded yet, so a purchase estimate cannot be made."
+msgstr "अभी तक उपयोग दर्ज नहीं हुआ है, इसलिए खरीद का अनुमान नहीं लगाया जा सकता।"
+
+msgid "Enter the name, the quantity just purchased, and when that batch expires."
+msgstr "नाम, अभी खरीदी गई मात्रा और उस बैच की समाप्ति तारीख दर्ज करें।"
+
+msgid "Ingredient name"
+msgstr "सामग्री का नाम"
+
+msgid "e.g. 10"
+msgstr "जैसे 10"
+
+msgid "kg, L, pcs"
+msgstr "किग्रा, लीटर, नग"
+
+msgid "Flag when usable stock is at or below this"
+msgstr "उपयोग योग्य भंडार इस स्तर पर या इससे कम होने पर चिह्नित करें"
+
+msgid "The expiry date cannot be earlier than the purchase date. Later purchases of the same ingredient are added as extra batches from its page."
+msgstr "समाप्ति तारीख खरीद की तारीख से पहले नहीं हो सकती। उसी सामग्री की बाद की खरीद को उसके पेज से अतिरिक्त बैच के रूप में जोड़ें।"
+
+msgid "Save ingredient"
+msgstr "सामग्री सहेजें"
+
+msgid "An ingredient is flagged when usable stock is at or below its reorder level. Expired quantity is not counted as usable."
+msgstr "जब उपयोग योग्य भंडार पुनः ऑर्डर स्तर पर या उससे कम होता है, तो सामग्री चिह्नित होती है। समाप्त मात्रा को उपयोग योग्य नहीं माना जाता।"
+
+#, python-format
+msgid "For each ingredient with use in the last %(lookback)s days, average daily use is that total divided by %(lookback)s. The estimate is the average times %(planning)s days. Suggested purchase is the estimate minus usable stock, or zero if the stock already covers it. Saved on %(date)s."
+msgstr "पिछले %(lookback)s दिनों में इस्तेमाल हुई हर सामग्री के लिए कुल उपयोग को %(lookback)s से भाग देकर औसत दैनिक उपयोग निकाला जाता है। अनुमान इस औसत को %(planning)s दिनों से गुणा करके मिलता है। सुझाई गई खरीद अनुमान में से उपयोग योग्य भंडार घटाकर निकाली जाती है; भंडार पर्याप्त हो तो मात्रा शून्य है। %(date)s को सहेजा गया।"
+
+msgid "Buy 0"
+msgstr "0 खरीदें"
+
+msgid "No estimate"
+msgstr "कोई अनुमान नहीं"
+
+#, python-format
+msgid "%(total)s %(unit)s used in %(days)s days"
+msgstr "%(days)s दिनों में %(total)s %(unit)s इस्तेमाल हुए"
+
+msgid "per day"
+msgstr "प्रति दिन"
+
+#, python-format
+msgid "Over %(days)s days that is %(quantity)s %(unit)s."
+msgstr "%(days)s दिनों में यह %(quantity)s %(unit)s होगा।"
+
+#, python-format
+msgid "Usable stock is %(quantity)s %(unit)s,"
+msgstr "उपयोग योग्य भंडार %(quantity)s %(unit)s है,"
+
+#, python-format
+msgid "so buy %(quantity)s %(unit)s."
+msgstr "इसलिए %(quantity)s %(unit)s खरीदें।"
+
+msgid "Add ingredients before generating a plan."
+msgstr "योजना बनाने से पहले सामग्री जोड़ें।"
+
+msgid "These three values, plus each ingredient's reorder level, are the checks the kitchen can change."
+msgstr "इन तीन मानों और हर सामग्री के पुनः ऑर्डर स्तर को रसोई अपनी ज़रूरत के अनुसार बदल सकती है।"
+
+msgid "Expiry alert threshold (days)"
+msgstr "समाप्ति चेतावनी सीमा (दिन)"
+
+msgid "Consumption look-back period (days)"
+msgstr "उपयोग की पिछली अवधि (दिन)"
+
+msgid "Planning period (days)"
+msgstr "योजना अवधि (दिन)"
+
+msgid "A batch is near expiry when the days left are at most the threshold. The purchase estimate uses consumption inside the look-back period and projects it across the planning period."
+msgstr "जब बचे हुए दिन सीमा के बराबर या उससे कम हों, तो बैच समाप्ति के करीब है। खरीद का अनुमान पिछली अवधि के उपयोग से निकालकर योजना अवधि के लिए लागू किया जाता है।"
+
+msgid "Save settings"
+msgstr "सेटिंग्स सहेजें"
+
+msgid "Sample data"
+msgstr "नमूना डेटा"
+
+msgid "Reload the sample kitchen used in the report example, or clear every ingredient and start empty. Settings above are kept."
+msgstr "रिपोर्ट के उदाहरण में इस्तेमाल की गई नमूना रसोई फिर से लोड करें, या सभी सामग्री हटाकर खाली शुरुआत करें। ऊपर की सेटिंग्स बनी रहेंगी।"
+
+msgid "Replace all kitchen records with the sample kitchen?"
+msgstr "सभी रसोई रिकॉर्ड को नमूना रसोई से बदलें?"
+
+msgid "Reload sample kitchen"
+msgstr "नमूना रसोई फिर से लोड करें"
+
+msgid "Delete all ingredients, stock, use, and plans?"
+msgstr "सभी सामग्री, भंडार, उपयोग और योजनाएँ हटाएँ?"
+
+msgid "Clear all records"
+msgstr "सभी रिकॉर्ड हटाएँ"

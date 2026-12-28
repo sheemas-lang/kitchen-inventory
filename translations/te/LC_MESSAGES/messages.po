@@ -1,0 +1,349 @@
+# Telugu translations for PROJECT.
+# Copyright (C) 2026 ORGANIZATION
+# This file is distributed under the same license as the PROJECT project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Kitchen Inventory\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-04 17:14+0530\n"
+"PO-Revision-Date: 2026-12-04 17:14+0530\n"
+"Language: te\n"
+"Language-Team: Telugu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Kitchen inventory"
+msgstr "వంటగది నిల్వలు"
+
+msgid "Institutional kitchen stock"
+msgstr "సంస్థ వంటగది నిల్వలు"
+
+msgid "Dashboard"
+msgstr "డ్యాష్‌బోర్డ్"
+
+msgid "Inventory"
+msgstr "నిల్వలు"
+
+msgid "Add ingredient"
+msgstr "పదార్థాన్ని జోడించండి"
+
+msgid "Record use"
+msgstr "వినియోగాన్ని నమోదు చేయండి"
+
+msgid "Use first"
+msgstr "ముందుగా ఉపయోగించండి"
+
+msgid "Running low"
+msgstr "నిల్వ తగ్గుతోంది"
+
+msgid "Purchase plan"
+msgstr "కొనుగోలు ప్రణాళిక"
+
+msgid "Settings"
+msgstr "సెట్టింగ్‌లు"
+
+msgid "Language"
+msgstr "భాష"
+
+msgid "Today in the kitchen"
+msgstr "ఈ రోజు వంటగదిలో"
+
+msgid "Stock, expiry, and what to buy are taken from the records, not from a handwritten estimate."
+msgstr "నిల్వ, గడువు మరియు కొనాల్సిన వస్తువుల వివరాలు చేతితో రాసిన అంచనా నుంచి కాకుండా రికార్డుల నుంచి తీసుకుంటారు."
+
+msgid "Ingredients"
+msgstr "పదార్థాలు"
+
+msgid "Expired or near expiry"
+msgstr "గడువు ముగిసినవి లేదా ముగియబోతున్నవి"
+
+msgid "At or below reorder"
+msgstr "మళ్లీ ఆర్డర్ స్థాయిలో లేదా అంతకంటే తక్కువ"
+
+msgid "To buy"
+msgstr "కొనాల్సినవి"
+
+#, python-format
+msgid "From the last %(days)s days of use"
+msgstr "గత %(days)s రోజుల వినియోగం ఆధారంగా"
+
+msgid "Sample kitchen"
+msgstr "నమూనా వంటగది"
+
+msgid "This data is loaded so each part of the system can be checked by hand."
+msgstr "వ్యవస్థలోని ప్రతి భాగాన్ని చేతితో పరిశీలించడానికి ఈ డేటా లోడ్ చేయబడింది."
+
+msgid "Milk"
+msgstr "పాలు"
+
+#, python-format
+msgid "expires in 2 days (the alert threshold is %(days)s days) and the usable stock is under the reorder level."
+msgstr "ఇంకా 2 రోజుల్లో గడువు ముగుస్తుంది (హెచ్చరిక పరిమితి %(days)s రోజులు) మరియు ఉపయోగించగల నిల్వ మళ్లీ ఆర్డర్ స్థాయి కంటే తక్కువగా ఉంది."
+
+msgid "Tomatoes"
+msgstr "టమాటాలు"
+
+msgid "have a batch that expired yesterday. The usable stock is exactly the reorder level, so the item is flagged."
+msgstr "నిన్న గడువు ముగిసిన ఒక బ్యాచ్ ఉంది. ఉపయోగించగల నిల్వ మళ్లీ ఆర్డర్ స్థాయికి సమానంగా ఉంది, కాబట్టి ఈ పదార్థాన్ని గుర్తించారు."
+
+msgid "Cooking oil"
+msgstr "వంట నూనె"
+
+msgid "has two batches. Only the one that expires within the threshold is listed under Use first."
+msgstr "రెండు బ్యాచ్‌లు ఉన్నాయి. పరిమితిలోపు గడువు ముగిసే బ్యాచ్ మాత్రమే ‘ముందుగా ఉపయోగించండి’ జాబితాలో కనిపిస్తుంది."
+
+msgid "Rice"
+msgstr "బియ్యం"
+
+msgid "had 30 kg used in the last 10 days and 10 kg left. For a 7-day plan the estimate is 21 kg, so the suggested purchase is 11 kg."
+msgstr "గత 10 రోజుల్లో 30 కిలోలు ఉపయోగించగా, 10 కిలోలు మిగిలాయి. 7 రోజుల ప్రణాళికకు అంచనా 21 కిలోలు; అందుకే 11 కిలోలు కొనాలని సూచించబడింది."
+
+msgid "Onions"
+msgstr "ఉల్లిపాయలు"
+
+msgid "had the same use, but 25 kg is still in stock, so the suggested purchase is 0."
+msgstr "అదే పరిమాణంలో ఉపయోగించబడ్డాయి, కానీ ఇంకా 25 కిలోలు నిల్వలో ఉన్నాయి. అందుకే కొనుగోలు పరిమాణం 0గా సూచించబడింది."
+
+msgid "Salt"
+msgstr "ఉప్పు"
+
+msgid "and"
+msgstr "మరియు"
+
+msgid "sugar"
+msgstr "చక్కెర"
+
+msgid "have no consumption, so no purchase estimate is made. Sugar expires in 10 days and is not near expiry."
+msgstr "వినియోగం నమోదు కాలేదు కాబట్టి కొనుగోలు అంచనా లేదు. చక్కెర గడువు 10 రోజుల్లో ముగుస్తుంది; ప్రస్తుతం గడువు దగ్గరలో లేదు."
+
+msgid "Use these first"
+msgstr "వీటిని ముందుగా ఉపయోగించండి"
+
+msgid "View all"
+msgstr "అన్నీ చూడండి"
+
+msgid "Nothing is expired or near expiry."
+msgstr "ఏదీ గడువు ముగియలేదు లేదా ముగియబోవడం లేదు."
+
+msgid "usable"
+msgstr "ఉపయోగించగల"
+
+msgid "reorder"
+msgstr "మళ్లీ ఆర్డర్"
+
+msgid "No ingredient is at or below its reorder level."
+msgstr "ఏ పదార్థం కూడా దాని మళ్లీ ఆర్డర్ స్థాయిలో లేదా అంతకంటే తక్కువగా లేదు."
+
+msgid "Suggested purchases"
+msgstr "సూచించిన కొనుగోళ్లు"
+
+msgid "Open the plan"
+msgstr "ప్రణాళికను తెరవండి"
+
+msgid "Buy"
+msgstr "కొనండి"
+
+msgid "No purchase is suggested from recent use. Open the plan to see items with no estimate."
+msgstr "ఇటీవలి వినియోగం ఆధారంగా కొనుగోలు సూచన లేదు. అంచనా లేని వస్తువులను చూడటానికి ప్రణాళికను తెరవండి."
+
+#, python-format
+msgid "Batches that are expired, or that expire within %(days)s days, listed with the earliest expiry first. In-date batches are left off this list."
+msgstr "గడువు ముగిసిన లేదా %(days)s రోజుల్లో గడువు ముగిసే బ్యాచ్‌లు ముందుగా గడువు ముగిసేవి మొదటగా కనిపించేలా జాబితా చేయబడ్డాయి. ఇంకా గడువు ఉన్న బ్యాచ్‌లు ఈ జాబితాలో ఉండవు."
+
+msgid "Ingredient"
+msgstr "పదార్థం"
+
+msgid "Quantity"
+msgstr "పరిమాణం"
+
+msgid "Purchased"
+msgstr "కొన్న తేదీ"
+
+msgid "Expires"
+msgstr "గడువు తేదీ"
+
+msgid "Status"
+msgstr "స్థితి"
+
+msgid "Nothing needs to be used first."
+msgstr "ముందుగా ఉపయోగించాల్సినది ఏదీ లేదు."
+
+msgid "Usable stock leaves out expired batches. Dates shown are the earliest batch still on the shelf."
+msgstr "ఉపయోగించగల నిల్వలో గడువు ముగిసిన బ్యాచ్‌లు ఉండవు. చూపించిన తేదీ షెల్ఫ్‌లో ఉన్న బ్యాచ్‌లలో అతి త్వరగా గడువు ముగిసే బ్యాచ్‌ది."
+
+msgid "Usable"
+msgstr "ఉపయోగించగల"
+
+msgid "On shelf"
+msgstr "షెల్ఫ్‌లో ఉన్నవి"
+
+msgid "Reorder"
+msgstr "మళ్లీ ఆర్డర్"
+
+msgid "Earliest expiry"
+msgstr "అతి దగ్గరి గడువు"
+
+msgid "No ingredients yet."
+msgstr "ఇంకా పదార్థాలు లేవు."
+
+msgid "Add the first one"
+msgstr "మొదటి పదార్థాన్ని జోడించండి"
+
+msgid "or load the sample kitchen from Settings."
+msgstr "లేదా సెట్టింగ్‌ల నుంచి నమూనా వంటగదిని లోడ్ చేయండి."
+
+msgid "Reorder level"
+msgstr "మళ్లీ ఆర్డర్ స్థాయి"
+
+msgid "Use the earliest expiry first."
+msgstr "అతి త్వరగా గడువు ముగిసేదాన్ని ముందుగా ఉపయోగించండి."
+
+msgid "Stock batches"
+msgstr "నిల్వ బ్యాచ్‌లు"
+
+msgid "Batch"
+msgstr "బ్యాచ్"
+
+msgid "Edit"
+msgstr "సవరించండి"
+
+msgid "Delete this batch?"
+msgstr "ఈ బ్యాచ్‌ను తొలగించాలా?"
+
+msgid "Delete"
+msgstr "తొలగించండి"
+
+msgid "No batches. Add one below."
+msgstr "బ్యాచ్‌లు లేవు. కింద ఒకటి జోడించండి."
+
+msgid "Add a purchase"
+msgstr "కొనుగోలును జోడించండి"
+
+msgid "Purchase date"
+msgstr "కొన్న తేదీ"
+
+msgid "Expiry date"
+msgstr "గడువు తేదీ"
+
+msgid "Add batch"
+msgstr "బ్యాచ్‌ను జోడించండి"
+
+msgid "Edit ingredient"
+msgstr "పదార్థాన్ని సవరించండి"
+
+msgid "Name"
+msgstr "పేరు"
+
+msgid "Unit"
+msgstr "కొలమానం"
+
+msgid "Save changes"
+msgstr "మార్పులను సేవ్ చేయండి"
+
+msgid "Delete this ingredient, its batches, and its history?"
+msgstr "ఈ పదార్థాన్ని, దాని బ్యాచ్‌లను, వినియోగ చరిత్రను తొలగించాలా?"
+
+msgid "Delete ingredient"
+msgstr "పదార్థాన్ని తొలగించండి"
+
+msgid "Recent use"
+msgstr "ఇటీవలి వినియోగం"
+
+msgid "No consumption recorded yet, so a purchase estimate cannot be made."
+msgstr "ఇంకా వినియోగం నమోదు కాలేదు కాబట్టి కొనుగోలు అంచనా వేయలేము."
+
+msgid "Enter the name, the quantity just purchased, and when that batch expires."
+msgstr "పేరు, ఇప్పుడే కొన్న పరిమాణం మరియు ఆ బ్యాచ్ గడువు తేదీని నమోదు చేయండి."
+
+msgid "Ingredient name"
+msgstr "పదార్థం పేరు"
+
+msgid "e.g. 10"
+msgstr "ఉదా. 10"
+
+msgid "kg, L, pcs"
+msgstr "కిలోలు, లీటర్లు, సంఖ్య"
+
+msgid "Flag when usable stock is at or below this"
+msgstr "ఉపయోగించగల నిల్వ ఈ స్థాయికి లేదా అంతకంటే తక్కువకు చేరినప్పుడు గుర్తించండి"
+
+msgid "The expiry date cannot be earlier than the purchase date. Later purchases of the same ingredient are added as extra batches from its page."
+msgstr "గడువు తేదీ కొనుగోలు తేదీ కంటే ముందుగా ఉండకూడదు. అదే పదార్థాన్ని తర్వాత కొంటే, దాని పేజీ నుంచి అదనపు బ్యాచ్‌లుగా జోడించండి."
+
+msgid "Save ingredient"
+msgstr "పదార్థాన్ని సేవ్ చేయండి"
+
+msgid "An ingredient is flagged when usable stock is at or below its reorder level. Expired quantity is not counted as usable."
+msgstr "ఉపయోగించగల నిల్వ మళ్లీ ఆర్డర్ స్థాయికి లేదా దాని కంటే తక్కువకు చేరితే పదార్థాన్ని గుర్తిస్తారు. గడువు ముగిసిన పరిమాణాన్ని ఉపయోగించగల నిల్వగా లెక్కించరు."
+
+#, python-format
+msgid "For each ingredient with use in the last %(lookback)s days, average daily use is that total divided by %(lookback)s. The estimate is the average times %(planning)s days. Suggested purchase is the estimate minus usable stock, or zero if the stock already covers it. Saved on %(date)s."
+msgstr "గత %(lookback)s రోజుల్లో ఉపయోగించిన ప్రతి పదార్థానికి, మొత్తం వినియోగాన్ని %(lookback)sతో భాగించి రోజువారీ సగటును లెక్కిస్తారు. ఆ సగటును %(planning)s రోజులతో గుణించి అంచనా వేస్తారు. ఉపయోగించగల నిల్వను అంచనా నుంచి తీసివేసి కొనుగోలు పరిమాణాన్ని సూచిస్తారు; నిల్వ సరిపోతే పరిమాణం సున్నా. %(date)sన సేవ్ చేయబడింది."
+
+msgid "Buy 0"
+msgstr "0 కొనండి"
+
+msgid "No estimate"
+msgstr "అంచనా లేదు"
+
+#, python-format
+msgid "%(total)s %(unit)s used in %(days)s days"
+msgstr "%(days)s రోజుల్లో %(total)s %(unit)s ఉపయోగించబడింది"
+
+msgid "per day"
+msgstr "రోజుకు"
+
+#, python-format
+msgid "Over %(days)s days that is %(quantity)s %(unit)s."
+msgstr "%(days)s రోజులకు అది %(quantity)s %(unit)s అవుతుంది."
+
+#, python-format
+msgid "Usable stock is %(quantity)s %(unit)s,"
+msgstr "ఉపయోగించగల నిల్వ %(quantity)s %(unit)s ఉంది,"
+
+#, python-format
+msgid "so buy %(quantity)s %(unit)s."
+msgstr "కాబట్టి %(quantity)s %(unit)s కొనండి."
+
+msgid "Add ingredients before generating a plan."
+msgstr "ప్రణాళికను రూపొందించే ముందు పదార్థాలను జోడించండి."
+
+msgid "These three values, plus each ingredient's reorder level, are the checks the kitchen can change."
+msgstr "ఈ మూడు విలువలు మరియు ప్రతి పదార్థం యొక్క మళ్లీ ఆర్డర్ స్థాయిని వంటగది మార్చవచ్చు."
+
+msgid "Expiry alert threshold (days)"
+msgstr "గడువు హెచ్చరిక పరిమితి (రోజులు)"
+
+msgid "Consumption look-back period (days)"
+msgstr "వినియోగాన్ని పరిశీలించే గత కాలం (రోజులు)"
+
+msgid "Planning period (days)"
+msgstr "ప్రణాళిక కాలం (రోజులు)"
+
+msgid "A batch is near expiry when the days left are at most the threshold. The purchase estimate uses consumption inside the look-back period and projects it across the planning period."
+msgstr "మిగిలిన రోజులు పరిమితికి సమానంగా లేదా తక్కువగా ఉంటే బ్యాచ్ గడువు దగ్గరలో ఉంది. గత కాలపు వినియోగాన్ని ఆధారంగా తీసుకుని ప్రణాళిక కాలానికి కొనుగోలు అంచనా వేస్తారు."
+
+msgid "Save settings"
+msgstr "సెట్టింగ్‌లను సేవ్ చేయండి"
+
+msgid "Sample data"
+msgstr "నమూనా డేటా"
+
+msgid "Reload the sample kitchen used in the report example, or clear every ingredient and start empty. Settings above are kept."
+msgstr "నివేదిక ఉదాహరణలో ఉపయోగించిన నమూనా వంటగదిని మళ్లీ లోడ్ చేయండి లేదా అన్ని పదార్థాలను తీసివేసి ఖాళీగా ప్రారంభించండి. పై సెట్టింగ్‌లు అలాగే ఉంటాయి."
+
+msgid "Replace all kitchen records with the sample kitchen?"
+msgstr "వంటగది రికార్డులన్నింటినీ నమూనా వంటగదితో భర్తీ చేయాలా?"
+
+msgid "Reload sample kitchen"
+msgstr "నమూనా వంటగదిని మళ్లీ లోడ్ చేయండి"
+
+msgid "Delete all ingredients, stock, use, and plans?"
+msgstr "పదార్థాలు, నిల్వ, వినియోగం, ప్రణాళికలు అన్నింటినీ తొలగించాలా?"
+
+msgid "Clear all records"
+msgstr "రికార్డులన్నింటినీ తొలగించండి"

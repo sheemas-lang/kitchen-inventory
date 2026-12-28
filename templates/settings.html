@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% block title %}{{ _("Settings") }} · {{ _("Kitchen inventory") }}{% endblock %}
+{% block content %}
+<section class="page-head">
+  <div>
+    <h1>{{ _("Settings") }}</h1>
+    <p class="lede">{{ _("These three values, plus each ingredient's reorder level, are the checks the kitchen can change.") }}</p>
+  </div>
+</section>
+
+{% if error %}
+  <p class="flash flash-error" role="alert">{{ error }}</p>
+{% endif %}
+
+<form class="stack" method="post" action="{{ url_for('settings') }}">
+  <label>{{ _("Expiry alert threshold (days)") }}
+    <input name="expiry_threshold_days" inputmode="numeric" value="{{ settings.expiry_threshold_days }}">
+  </label>
+  <label>{{ _("Consumption look-back period (days)") }}
+    <input name="lookback_days" inputmode="numeric" value="{{ settings.lookback_days }}">
+  </label>
+  <label>{{ _("Planning period (days)") }}
+    <input name="planning_days" inputmode="numeric" value="{{ settings.planning_days }}">
+  </label>
+  <p class="hint">{{ _("A batch is near expiry when the days left are at most the threshold. The purchase estimate uses consumption inside the look-back period and projects it across the planning period.") }}</p>
+  <button class="btn" type="submit">{{ _("Save settings") }}</button>
+</form>
+
+<section class="panel">
+  <h2>{{ _("Sample data") }}</h2>
+  <p>{{ _("Reload the sample kitchen used in the report example, or clear every ingredient and start empty. Settings above are kept.") }}</p>
+  <div class="row">
+    <form method="post" action="{{ url_for('reload_sample') }}" onsubmit="return confirm('{{ _("Replace all kitchen records with the sample kitchen?") }}');">
+      <button class="btn" type="submit">{{ _("Reload sample kitchen") }}</button>
+    </form>
+    <form method="post" action="{{ url_for('clear_data') }}" onsubmit="return confirm('{{ _("Delete all ingredients, stock, use, and plans?") }}');">
+      <button class="btn danger" type="submit">{{ _("Clear all records") }}</button>
+    </form>
+  </div>
+</section>
+{% endblock %}

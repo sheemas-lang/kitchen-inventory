@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block title %}{{ _("Use first") }} · {{ _("Kitchen inventory") }}{% endblock %}
+{% block content %}
+<section class="page-head">
+  <div>
+    <h1>{{ _("Use first") }}</h1>
+    <p class="lede">
+      {{ _("Batches that are expired, or that expire within %(days)s days, listed with the earliest expiry first. In-date batches are left off this list.", days=settings.expiry_threshold_days) }}
+    </p>
+  </div>
+</section>
+
+{% if batches %}
+<div class="table-wrap">
+  <table>
+    <thead>
+      <tr>
+        <th>{{ _("Ingredient") }}</th>
+        <th>{{ _("Quantity") }}</th>
+        <th>{{ _("Purchased") }}</th>
+        <th>{{ _("Expires") }}</th>
+        <th>{{ _("Status") }}</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for batch in batches %}
+      <tr>
+        <td><a href="{{ url_for('item_detail', item_id=batch.item_id) }}">{{ batch.item_name }}</a></td>
+        <td>{{ batch.quantity|qty }} {{ batch.unit }}</td>
+        <td>{{ batch.purchase_date|dmy }}</td>
+        <td>{{ batch.expiry_date|dmy }}</td>
+        <td>
+          <span class="badge badge-{{ batch.status|replace('_', '-') }}">{{ _(batch.days_label) }}</span>
+        </td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% else %}
+  <p class="empty">{{ _("Nothing needs to be used first.") }}</p>
+{% endif %}
+{% endblock %}

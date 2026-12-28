@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+{% block title %}{{ _("Inventory") }} · {{ _("Kitchen inventory") }}{% endblock %}
+{% block content %}
+<section class="page-head">
+  <div>
+    <h1>{{ _("Inventory") }}</h1>
+    <p class="lede">{{ _("Usable stock leaves out expired batches. Dates shown are the earliest batch still on the shelf.") }}</p>
+  </div>
+  <a class="btn" href="{{ url_for('new_item') }}">{{ _("Add ingredient") }}</a>
+</section>
+
+{% if items %}
+<div class="table-wrap">
+  <table>
+    <thead>
+      <tr>
+        <th>{{ _("Ingredient") }}</th>
+        <th>{{ _("Usable") }}</th>
+        <th>{{ _("On shelf") }}</th>
+        <th>{{ _("Reorder") }}</th>
+        <th>{{ _("Earliest expiry") }}</th>
+        <th>{{ _("Status") }}</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for item in items %}
+      <tr>
+        <td><a href="{{ url_for('item_detail', item_id=item.item_id) }}">{{ item.item_name }}</a></td>
+        <td>{{ item.usable|qty }} {{ item.unit }}</td>
+        <td>{{ item.on_shelf|qty }} {{ item.unit }}</td>
+        <td>{{ item.reorder_level|qty }} {{ item.unit }}</td>
+        <td>
+          {% if item.nearest_expiry %}
+            {{ item.nearest_expiry|dmy }}<br><span class="muted">{{ item.nearest_label }}</span>
+          {% else %}
+            -
+          {% endif %}
+        </td>
+        <td>
+          {% for badge in item.badges %}
+            <span class="badge badge-{{ badge|lower|replace(' ', '-') }}">{{ _(badge) }}</span>
+          {% endfor %}
+        </td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% else %}
+<p class="empty">
+  {{ _("No ingredients yet.") }}
+  <a href="{{ url_for('new_item') }}">{{ _("Add the first one") }}</a>,
+  {{ _("or load the sample kitchen from Settings.") }}
+</p>
+{% endif %}
+{% endblock %}

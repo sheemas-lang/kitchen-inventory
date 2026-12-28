@@ -1,0 +1,105 @@
+{% extends "base.html" %}
+{% block title %}{{ _("Dashboard") }} · {{ _("Kitchen inventory") }}{% endblock %}
+{% block content %}
+<section class="page-head">
+  <div>
+    <h1>{{ _("Today in the kitchen") }}</h1>
+    <p class="lede">{{ today|dmy }}. {{ _("Stock, expiry, and what to buy are taken from the records, not from a handwritten estimate.") }}</p>
+  </div>
+</section>
+
+<section class="stats">
+  <article class="stat">
+    <span>{{ _("Ingredients") }}</span>
+    <strong>{{ inventory|length }}</strong>
+  </article>
+  <article class="stat">
+    <span>{{ _("Use first") }}</span>
+    <strong>{{ expiry_count }}</strong>
+    <a href="{{ url_for('expiry') }}">{{ _("Expired or near expiry") }}</a>
+  </article>
+  <article class="stat">
+    <span>{{ _("Running low") }}</span>
+    <strong>{{ low_count }}</strong>
+    <a href="{{ url_for('low_stock') }}">{{ _("At or below reorder") }}</a>
+  </article>
+  <article class="stat">
+    <span>{{ _("To buy") }}</span>
+    <strong>{{ to_buy_count }}</strong>
+    <a href="{{ url_for('plan') }}">{{ _("From the last %(days)s days of use", days=settings.lookback_days) }}</a>
+  </article>
+</section>
+
+{% if show_sample %}
+<section class="panel sample">
+  <h2>{{ _("Sample kitchen") }}</h2>
+  <p>{{ _("This data is loaded so each part of the system can be checked by hand.") }}</p>
+  <ul>
+    <li><strong>{{ _("Milk") }}</strong> {{ _("expires in 2 days (the alert threshold is %(days)s days) and the usable stock is under the reorder level.", days=settings.expiry_threshold_days) }}</li>
+    <li><strong>{{ _("Tomatoes") }}</strong> {{ _("have a batch that expired yesterday. The usable stock is exactly the reorder level, so the item is flagged.") }}</li>
+    <li><strong>{{ _("Cooking oil") }}</strong> {{ _("has two batches. Only the one that expires within the threshold is listed under Use first.") }}</li>
+    <li><strong>{{ _("Rice") }}</strong> {{ _("had 30 kg used in the last 10 days and 10 kg left. For a 7-day plan the estimate is 21 kg, so the suggested purchase is 11 kg.") }}</li>
+    <li><strong>{{ _("Onions") }}</strong> {{ _("had the same use, but 25 kg is still in stock, so the suggested purchase is 0.") }}</li>
+    <li><strong>{{ _("Salt") }}</strong> {{ _("and") }} <strong>{{ _("sugar") }}</strong> {{ _("have no consumption, so no purchase estimate is made. Sugar expires in 10 days and is not near expiry.") }}</li>
+  </ul>
+</section>
+{% endif %}
+
+<div class="split">
+  <section class="panel">
+    <div class="panel-head">
+      <h2>{{ _("Use these first") }}</h2>
+      <a href="{{ url_for('expiry') }}">{{ _("View all") }}</a>
+    </div>
+    {% if expiry %}
+      <ul class="plain">
+        {% for batch in expiry %}
+          <li>
+            <a href="{{ url_for('item_detail', item_id=batch.item_id) }}">{{ batch.item_name }}</a>
+            <span>{{ batch.quantity|qty }} {{ batch.unit }} · {{ batch.days_label }}</span>
+          </li>
+        {% endfor %}
+      </ul>
+    {% else %}
+      <p class="empty">{{ _("Nothing is expired or near expiry.") }}</p>
+    {% endif %}
+  </section>
+  <section class="panel">
+    <div class="panel-head">
+      <h2>{{ _("Running low") }}</h2>
+      <a href="{{ url_for('low_stock') }}">{{ _("View all") }}</a>
+    </div>
+    {% if low %}
+      <ul class="plain">
+        {% for item in low %}
+          <li>
+            <a href="{{ url_for('item_detail', item_id=item.item_id) }}">{{ item.item_name }}</a>
+            <span>{{ item.usable|qty }} {{ item.unit }} {{ _("usable") }} · {{ _("reorder") }} {{ item.reorder_level|qty }}</span>
+          </li>
+        {% endfor %}
+      </ul>
+    {% else %}
+      <p class="empty">{{ _("No ingredient is at or below its reorder level.") }}</p>
+    {% endif %}
+  </section>
+</div>
+
+<section class="panel">
+  <div class="panel-head">
+    <h2>{{ _("Suggested purchases") }}</h2>
+    <a href="{{ url_for('plan') }}">{{ _("Open the plan") }}</a>
+  </div>
+  {% if to_buy %}
+    <ul class="plain">
+      {% for plan in to_buy %}
+        <li>
+          <a href="{{ url_for('item_detail', item_id=plan.item_id) }}">{{ plan.item_name }}</a>
+          <span>{{ _("Buy") }} {{ plan.suggested_quantity|qty }} {{ plan.unit }}</span>
+        </li>
+      {% endfor %}
+    </ul>
+  {% else %}
+    <p class="empty">{{ _("No purchase is suggested from recent use. Open the plan to see items with no estimate.") }}</p>
+  {% endif %}
+</section>
+{% endblock %}

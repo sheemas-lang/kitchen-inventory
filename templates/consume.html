@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% block title %}Record use · Kitchen inventory{% endblock %}
+{% block content %}
+<section class="page-head">
+  <div>
+    <h1>Record use</h1>
+    <p class="lede">The quantity is taken from batches that have not expired, starting with the earliest expiry date. If you enter more than the usable stock, nothing is changed.</p>
+  </div>
+</section>
+{% if error %}
+  <p class="flash flash-error" role="alert">{{ error }}</p>
+{% endif %}
+{% if items %}
+<form class="stack" method="post" action="{{ url_for('consume') }}">
+  <label>Ingredient
+    <select name="item_id">
+      <option value="">Choose an ingredient</option>
+      {% for item in items %}
+        <option value="{{ item.item_id }}" {% if form.item_id|string == item.item_id|string %}selected{% endif %}>
+          {{ item.item_name }} — {{ item.usable|qty }} {{ item.unit }} usable
+        </option>
+      {% endfor %}
+    </select>
+  </label>
+  <label>Quantity used
+    <input name="quantity_used" inputmode="decimal" value="{{ form.quantity_used }}">
+  </label>
+  <label>Date used
+    <input type="date" name="consumption_date" value="{{ form.consumption_date }}">
+  </label>
+  <button class="btn" type="submit">Save consumption</button>
+</form>
+{% else %}
+  <p class="empty">Add an ingredient before recording use.</p>
+{% endif %}
+{% endblock %}
