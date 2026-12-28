@@ -110,10 +110,3 @@ kitchen-inventory/
 
 The SQLite database is stored in `instance/`. That folder and virtual environment files are excluded from Git by `.gitignore`. Your local database stays on your computer and is created when the app starts.
 
-## 🤝 Contributing
-
-Suggestions and improvements are welcome. For a change, create a branch, make the update, and open a pull request.
-
-## 📄 License
-
-No license has been added yet. Ask the project owner before reusing or distributing this code.
